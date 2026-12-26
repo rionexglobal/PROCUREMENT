@@ -1,0 +1,19 @@
+# Local application data and uploaded business files
+app/data/
+backups/
+restored/
+
+# Installed dependencies and generated output
+app/node_modules/
+app/dist/
+
+# Local backup credentials and logs
+backup/backup-key.json
+backup/backup-log.txt
+
+# Local environment and operating-system files
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
